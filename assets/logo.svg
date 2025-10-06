@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="72" viewBox="0 0 300 72">
+  <rect width="300" height="72" fill="white"/>
+  <g>
+    <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle"
+      font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#2b2b2b" letter-spacing="1.2">
+      Joa &amp; Joi
+    </text>
+  </g>
+</svg>

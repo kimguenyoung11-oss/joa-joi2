@@ -1,0 +1,170 @@
+[
+  {
+    "id": "aurora-tote",
+    "name": "Aurora Tote",
+    "price": 149.0,
+    "color": "Caramello",
+    "material": "Pelle vegana",
+    "desc": "Tote minimal con manici morbidi e interno capiente.",
+    "image": "assets/images/aurora-tote.jpg",
+    "tags": [
+      "tote",
+      "work"
+    ],
+    "collection": "tote"
+  },
+  {
+    "id": "luna-cross",
+    "name": "Luna Crossbody",
+    "price": 119.0,
+    "color": "Avorio",
+    "material": "Pelle martellata",
+    "desc": "Tracolla compatta con patta magnetica e tasca interna.",
+    "image": "assets/images/luna-cross.jpg",
+    "tags": [
+      "crossbody",
+      "daily"
+    ],
+    "collection": "crossbody"
+  },
+  {
+    "id": "aria-shoulder",
+    "name": "Aria Shoulder",
+    "price": 129.0,
+    "color": "Nero",
+    "material": "Pelle liscia",
+    "desc": "Borsa a spalla con silhouette morbida e profilo pulito.",
+    "image": "assets/images/aria-shoulder.jpg",
+    "tags": [
+      "shoulder",
+      "evening"
+    ],
+    "collection": "shoulder"
+  },
+  {
+    "id": "sole-mini",
+    "name": "Sole Mini",
+    "price": 99.0,
+    "color": "Miele",
+    "material": "Pelle saffiano",
+    "desc": "Mini bag con tracolla removibile, perfetta per la sera.",
+    "image": "assets/images/sole-mini.jpg",
+    "tags": [
+      "mini",
+      "evening"
+    ],
+    "collection": "mini"
+  },
+  {
+    "id": "eden-hobo",
+    "name": "Eden Hobo",
+    "price": 149.0,
+    "color": "Oliva",
+    "material": "Pelle martellata",
+    "desc": "Hobo morbida con zip superiore e tasche organizzate.",
+    "image": "assets/images/eden-hobo.jpg",
+    "tags": [
+      "hobo",
+      "daily"
+    ],
+    "collection": "hobo"
+  },
+  {
+    "id": "muse-satchel",
+    "name": "Muse Satchel",
+    "price": 169.0,
+    "color": "Bordeaux",
+    "material": "Pelle pieno fiore",
+    "desc": "Satchel strutturata con manico e tracolla regolabile.",
+    "image": "assets/images/muse-satchel.jpg",
+    "tags": [
+      "satchel",
+      "work"
+    ],
+    "collection": "satchel"
+  },
+  {
+    "id": "nuvola-bucket",
+    "name": "Nuvola Bucket",
+    "price": 129.0,
+    "color": "Crema",
+    "material": "Pelle scamosciata",
+    "desc": "Bucket bag con chiusura a coulisse e base rigida.",
+    "image": "assets/images/nuvola-bucket.jpg",
+    "tags": [
+      "bucket",
+      "daily"
+    ],
+    "collection": "bucket"
+  },
+  {
+    "id": "via-backpack",
+    "name": "Via Backpack",
+    "price": 179.0,
+    "color": "Cuoio",
+    "material": "Pelle pieno fiore",
+    "desc": "Zaino slim con tasca frontale e scomparto laptop 13”.",
+    "image": "assets/images/via-backpack.jpg",
+    "tags": [
+      "backpack",
+      "work"
+    ],
+    "collection": "backpack"
+  },
+  {
+    "id": "duna-tote",
+    "name": "Duna Tote",
+    "price": 139.0,
+    "color": "Sabbia",
+    "material": "Pelle vegana",
+    "desc": "Tote leggera con interno organizzato in 3 scomparti.",
+    "image": "assets/images/duna-tote.jpg",
+    "tags": [
+      "tote",
+      "daily"
+    ],
+    "collection": "tote"
+  },
+  {
+    "id": "vela-cross",
+    "name": "Vela Crossbody",
+    "price": 109.0,
+    "color": "Nude",
+    "material": "Pelle liscia",
+    "desc": "Crossbody essenziale con tracolla regolabile.",
+    "image": "assets/images/vela-cross.jpg",
+    "tags": [
+      "crossbody",
+      "daily"
+    ],
+    "collection": "crossbody"
+  },
+  {
+    "id": "nox-mini",
+    "name": "Nox Mini",
+    "price": 95.0,
+    "color": "Nero",
+    "material": "Pelle martellata",
+    "desc": "Mini con pattina e dettaglio metallico dorato.",
+    "image": "assets/images/nox-mini.jpg",
+    "tags": [
+      "mini",
+      "evening"
+    ],
+    "collection": "mini"
+  },
+  {
+    "id": "campo-hobo",
+    "name": "Campo Hobo",
+    "price": 149.0,
+    "color": "Muschio",
+    "material": "Pelle scamosciata",
+    "desc": "Hobo capiente con profilo morbido e cuciture a vista.",
+    "image": "assets/images/campo-hobo.jpg",
+    "tags": [
+      "hobo",
+      "daily"
+    ],
+    "collection": "hobo"
+  }
+]

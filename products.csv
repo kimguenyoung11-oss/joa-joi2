@@ -1,0 +1,13 @@
+id;name;price;color;material;desc;image;tags
+aurora-tote;Aurora Tote;149.00;Caramello;Pelle vegana;Tote minimal con manici morbidi e interno capiente.;assets/images/aurora-tote.jpg;tote,work
+luna-cross;Luna Crossbody;119.00;Avorio;Pelle martellata;Tracolla compatta con patta magnetica e tasca interna.;assets/images/luna-cross.jpg;crossbody,daily
+aria-shoulder;Aria Shoulder;129.00;Nero;Pelle liscia;Borsa a spalla con silhouette morbida e profilo pulito.;assets/images/aria-shoulder.jpg;shoulder,evening
+sole-mini;Sole Mini;99.00;Miele;Pelle saffiano;Mini bag con tracolla removibile, perfetta per la sera.;assets/images/sole-mini.jpg;mini,evening
+eden-hobo;Eden Hobo;149.00;Oliva;Pelle martellata;Hobo morbida con zip superiore e tasche organizzate.;assets/images/eden-hobo.jpg;hobo,daily
+muse-satchel;Muse Satchel;169.00;Bordeaux;Pelle pieno fiore;Satchel strutturata con manico e tracolla regolabile.;assets/images/muse-satchel.jpg;satchel,work
+nuvola-bucket;Nuvola Bucket;129.00;Crema;Pelle scamosciata;Bucket bag con chiusura a coulisse e base rigida.;assets/images/nuvola-bucket.jpg;bucket,daily
+via-backpack;Via Backpack;179.00;Cuoio;Pelle pieno fiore;Zaino slim con tasca frontale e scomparto laptop 13”.;assets/images/via-backpack.jpg;backpack,work
+duna-tote;Duna Tote;139.00;Sabbia;Pelle vegana;Tote leggera con interno organizzato in 3 scomparti.;assets/images/duna-tote.jpg;tote,daily
+vela-cross;Vela Crossbody;109.00;Nude;Pelle liscia;Crossbody essenziale con tracolla regolabile.;assets/images/vela-cross.jpg;crossbody,daily
+nox-mini;Nox Mini;95.00;Nero;Pelle martellata;Mini con pattina e dettaglio metallico dorato.;assets/images/nox-mini.jpg;mini,evening
+campo-hobo;Campo Hobo;149.00;Muschio;Pelle scamosciata;Hobo capiente con profilo morbido e cuciture a vista.;assets/images/campo-hobo.jpg;hobo,daily

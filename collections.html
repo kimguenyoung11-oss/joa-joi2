@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="it">
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Joa & Joi — Borse essenziali ed eleganti. Tote, crossbody, hobo, mini.">
+  <meta property="og:title" content="Joa & Joi — Borse essenziali, eleganza quotidiana">
+  <meta property="og:description" content="Shop ufficiale Joa & Joi. Scopri tote, crossbody, hobo e mini.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/aurora-tote.jpg">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preload" as="image" href="assets/images/aurora-tote.jpg">
+  <link rel="stylesheet" href="styles.css">
+
+<title>Collezioni — Joa & Joi</title>
+</head>
+<body>
+  <nav class="nav">
+    <div class="brand">
+      <img src="assets/logo.svg" alt="Joa & Joi logo">
+      <strong>Joa & Joi</strong>
+    </div>
+    <div class="menu">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="collections.html">Collezioni</a>
+      <a href="index.html#contatti">Contatti</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="section-title">
+      <h1>Collezioni</h1>
+    </div>
+    <div class="grid" id="cols"></div>
+  </main>
+
+  <footer class="footer container">
+    <div>© <span id="year"></span> Joa & Joi.</div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    renderCollections();
+  </script>
+</body>
+</html>

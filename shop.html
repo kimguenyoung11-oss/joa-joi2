@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="it">
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Joa & Joi — Borse essenziali ed eleganti. Tote, crossbody, hobo, mini.">
+  <meta property="og:title" content="Joa & Joi — Borse essenziali, eleganza quotidiana">
+  <meta property="og:description" content="Shop ufficiale Joa & Joi. Scopri tote, crossbody, hobo e mini.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/aurora-tote.jpg">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preload" as="image" href="assets/images/aurora-tote.jpg">
+  <link rel="stylesheet" href="styles.css">
+
+<title>Shop — Joa & Joi</title>
+</head>
+<body>
+  <nav class="nav">
+    <div class="brand">
+      <img src="assets/logo.svg" alt="Joa & Joi logo">
+      <strong>Joa & Joi</strong>
+    </div>
+    <div class="menu">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="collections.html">Collezioni</a>
+      <a href="index.html#contatti">Contatti</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="section-title">
+      <h1>Shop</h1>
+      <span class="small" id="count"></span>
+    </div>
+
+    <div class="filters" aria-label="Filtri">
+      <input class="input" id="q" placeholder="Cerca modelli…" aria-label="Cerca">
+      <select class="select" id="collection" aria-label="Collezione">
+        <option value="">Tutte le categorie</option>
+        <option value="tote">Tote</option>
+        <option value="crossbody">Crossbody</option>
+        <option value="hobo">Hobo</option>
+        <option value="mini">Mini</option>
+        <option value="satchel">Satchel</option>
+        <option value="backpack">Backpack</option>
+      </select>
+      <select class="select" id="material" aria-label="Materiale">
+        <option value="">Tutti i materiali</option>
+        <option value="Pelle vegana">Pelle vegana</option>
+        <option value="Pelle martellata">Pelle martellata</option>
+        <option value="Pelle liscia">Pelle liscia</option>
+        <option value="Pelle saffiano">Pelle saffiano</option>
+        <option value="Pelle pieno fiore">Pelle pieno fiore</option>
+        <option value="Pelle scamosciata">Pelle scamosciata</option>
+      </select>
+      <div class="range">
+        <label class="small" for="maxp">Prezzo max</label>
+        <input id="maxp" type="range" min="80" max="200" step="5" value="200">
+        <span class="small" id="maxp_val">€ 200</span>
+      </div>
+    </div>
+
+    <div class="grid" id="grid" role="list"></div>
+  </main>
+
+  <footer class="footer container">
+    <div>© <span id="year"></span> Joa & Joi.</div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    initShop();
+  </script>
+</body>
+</html>
